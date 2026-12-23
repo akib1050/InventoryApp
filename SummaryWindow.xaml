@@ -1,0 +1,32 @@
+<Window x:Class="InventoryApp.SummaryWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Inventory Summary"
+        Width="300" SizeToContent="Height"
+        ResizeMode="NoResize" ShowInTaskbar="False"
+        WindowStartupLocation="CenterOwner">
+    <Grid Margin="12">
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="*" />
+            <ColumnDefinition Width="Auto" />
+        </Grid.ColumnDefinitions>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="Auto" />
+        </Grid.RowDefinitions>
+
+        <TextBlock Grid.Row="0" Grid.Column="0" Margin="0,4" Text="Products:" />
+        <TextBlock x:Name="ProductCountText" Grid.Row="0" Grid.Column="1" Margin="0,4" FontWeight="Bold" />
+
+        <TextBlock Grid.Row="1" Grid.Column="0" Margin="0,4" Text="Total units in stock:" />
+        <TextBlock x:Name="TotalUnitsText" Grid.Row="1" Grid.Column="1" Margin="0,4" FontWeight="Bold" />
+
+        <TextBlock Grid.Row="2" Grid.Column="0" Margin="0,4" Text="Stock value:" />
+        <TextBlock x:Name="StockValueText" Grid.Row="2" Grid.Column="1" Margin="0,4" FontWeight="Bold" />
+
+        <TextBlock x:Name="LowStockLabel" Grid.Row="3" Grid.Column="0" Margin="0,4" />
+        <TextBlock x:Name="LowStockText" Grid.Row="3" Grid.Column="1" Margin="0,4" FontWeight="Bold" />
+    </Grid>
+</Window>
